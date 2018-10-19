@@ -1,0 +1,1 @@
+# Liste von hilfreichen Erkenntnissen im Bereich Data-Management
