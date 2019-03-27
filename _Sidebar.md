@@ -2,7 +2,7 @@
  [Home](Home)
 
 ## Nutzung
- [Voraussetzungen](1.Voraussetzungen)
+ [Vorraussetzungen](1.Vorraussetzungen)
 
  [Get It Running](2.-Get-it-running)
 
