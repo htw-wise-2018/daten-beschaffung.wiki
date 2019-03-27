@@ -13,3 +13,5 @@
  [Files](Files)
 ## Help
  [Helpful-Links](Helpful-Links)
+
+  [FAQ](FAQ)
