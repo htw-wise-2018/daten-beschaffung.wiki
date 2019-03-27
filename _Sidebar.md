@@ -8,5 +8,7 @@
 
 
 ## Dokumentation
- [Architecture](Architecture)
+ [Architektur](Architecture)
+ 
+ [Files](Files)
 ## TO-DO
