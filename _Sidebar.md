@@ -7,6 +7,6 @@
  [Get It Running](2.-Get-it-running)
 
 
-## Architektur
+## Dokumentation
  [Architecture](Architecture)
 ## TO-DO
