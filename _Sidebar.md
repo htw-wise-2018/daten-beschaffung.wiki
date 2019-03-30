@@ -12,6 +12,6 @@
  
  [Files](Files)
 ## Help
- [Helpful-Links](Helpful-Links)
+  [NetCDF Files](NetCDF-Files)
 
-  [NetCDF-Files](NetCDF-Files)
+ [Helpful-Links](Helpful-Links)
