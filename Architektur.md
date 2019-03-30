@@ -1,7 +1,10 @@
 ## Ablauf
+
+[verwendeter FTP-Server](ftp://ftp.ifremer.fr/ifremer/argo/)
+
 * tägliche FTP-Abfrage nach Veränderungen im Datenbestand
 * Index-Datei lesen (`argo_index_this_week_prof.txt`)
-* pro Eintrag die gewünschten Daten aus der entsprechenen Datei laden
+* pro Eintrag die gewünschten Daten der entsprechenen Datei (aus `latest_data`) laden
 * Parsen und Speicherung in Datenbank
 
 ### Skizze
