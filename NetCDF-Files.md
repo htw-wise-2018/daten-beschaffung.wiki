@@ -1,8 +1,9 @@
 ### Was ist eine NetCDF-Datei?
-* Selbstbeschreibend, was bedeutet, dass eine netCDF-Datei Informationen zu den in der Datei enthaltenen Daten umfasst, beispielsweise dazu, wann Datenelemente erfasst wurden und welche Maßeinheiten verwendet wurden.
-* Plattformunabhängig
-* Skalierbar, insofern, dass eine kleine Teilmenge einer großen netCDF-Datei effizient aufgerufen werden kann, ohne dass die gesamte Datei gelesen werden muss.
-* Die Daten in einer netCDF-Datei werden als Arrays gespeichert. Beispiel: Die Temperaturschwankungen an einem Ort im Zeitverlauf werden als eindimensionales Array gespeichert. Die Temperatur in einem Gebiet innerhalb eines bestimmten Zeitraums wird als zweidimensionales Array gespeichert.
+* _Selbstbeschreibend_ <br>eine NetCDF-Datei umfasst Informationen zu den in der Datei enthaltenen Daten <br>
+(z.B wann Datenelemente erfasst wurden und welche Maßeinheiten verwendet wurden)
+* _Plattformunabhängig_
+* _Skalierbar_ <br>eine kleine Teilmenge einer großen NetCDF-Datei kann effizient aufgerufen werden, ohne dass die gesamte Datei gelesen werden muss
+* Die Daten in einer NetCDF-Datei werden als Arrays gespeichert.<br>Beispiel: Die Temperaturschwankungen an einem Ort im Zeitverlauf werden als eindimensionales Array gespeichert. Die Temperatur in einem Gebiet innerhalb eines bestimmten Zeitraums wird als zweidimensionales Array gespeichert.
 #### Aufbau
 * Dimensionen für Größen der Variablen
 * Variablen für Daten
