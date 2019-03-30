@@ -1,3 +1,7 @@
+## Aufbau
+Das Programm ist in fünf 'Packages' gegliedert mit jeweils einer Scala-Datei. Zu jeder Scala-Datei wird im Folgenden die zugehörige Funktion innerhalb des Programms beschrieben um einen Überblick
+über die Komponenten zu erhalten.
+
 ### eccoutil/ArgoFloatException.scala
 Die Datei 'ArgoFloatException' enthält wie der Name bereits andeutet eine eigene Exception um
 dem Nutzer des Programms ggf. eine sinnvolle Fehlermeldung zurückzugeben.
