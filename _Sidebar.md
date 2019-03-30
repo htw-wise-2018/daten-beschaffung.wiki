@@ -8,7 +8,7 @@
 
 
 ## Dokumentation
- [Architektur](Architecture)
+ [Architektur](Architektur)
  
  [Files](Files)
 ## Help
